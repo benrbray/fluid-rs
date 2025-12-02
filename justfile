@@ -1,5 +1,5 @@
 build-crate:
-  cd crate && wasm-pack build --target web
+  cd crate && wasm-pack build --target bundler
 
 build-web:
   cd web && pnpm run build
