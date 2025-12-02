@@ -1,0 +1,38 @@
+{
+  "name": "@benrbray/fluid",
+  "private": false,
+  "version": "0.0.0",
+  "type": "module",
+  "types": "./dist/fluid.d.ts",
+  "exports": {
+    ".": "./dist/fluid.js"
+  },
+  "files": [
+    "dist",
+    "lib"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "wasm-fluid": "../crate/pkg"
+  },
+  "devDependencies": {
+    "@microsoft/api-extractor": "^7.55.1",
+    "@types/node": "^22.0.2",
+    "solid-js": "^1.9.10",
+    "typescript": "^5.8.2",
+    "unplugin-dts": "1.0.0-beta.6",
+    "vite": "npm:rolldown-vite@7.2.5",
+    "vite-plugin-solid": "^2.11.10",
+    "vite-plugin-wasm": "^3.5.0",
+    "vite-tsconfig-paths": "^5.1.4"
+  },
+  "pnpm": {
+    "overrides": {
+      "vite": "npm:rolldown-vite@7.2.5"
+    }
+  }
+}

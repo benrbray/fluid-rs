@@ -1,0 +1,9 @@
+{
+  "extends" : "./tsconfig.base.json",
+  "include": ["src", "lib", "types"],
+  "compilerOptions": {
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "jsx": "preserve",
+    "jsxImportSource": "solid-js",
+  }
+}
