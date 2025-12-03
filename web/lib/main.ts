@@ -1,4 +1,1 @@
-import { greet } from "wasm-fluid";
-// import { WebClient } from "wasm-fluid/wasm_fluid";
-
-greet("Ben");
+export { greet, GameState, get_matrix } from "wasm-fluid";

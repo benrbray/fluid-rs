@@ -21,9 +21,9 @@ export default defineConfig({
     tsConfigPaths(),
     dts({ bundleTypes: true, tsconfigPath: "./tsconfig.lib.json" }),
   ],
-  optimizeDeps: {
-    include: ["../crate/pkg"]
-  },
+  // optimizeDeps: {
+  //   include: ["../crate/pkg"]
+  // },
   build: {
     target: "esnext",
     lib: {
